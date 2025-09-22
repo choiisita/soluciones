@@ -1,0 +1,8 @@
+C:\Users\USER\Downloads\solucion\Solucion\Solucion2c#\bin\Debug\Solucion2c#.exe.config
+C:\Users\USER\Downloads\solucion\Solucion\Solucion2c#\bin\Debug\Solucion2c#.exe
+C:\Users\USER\Downloads\solucion\Solucion\Solucion2c#\bin\Debug\Solucion2c#.pdb
+C:\Users\USER\Downloads\solucion\Solucion\Solucion2c#\obj\Debug\Solucion2c#.csproj.AssemblyReference.cache
+C:\Users\USER\Downloads\solucion\Solucion\Solucion2c#\obj\Debug\Solucion2c#.csproj.CoreCompileInputs.cache
+C:\Users\USER\Downloads\solucion\Solucion\Solucion2c#\obj\Debug\Solucion2c#.exe
+C:\Users\USER\Downloads\solucion\Solucion\Solucion2c#\obj\Debug\Solucion2c#.pdb
+C:\Users\USER\Downloads\solucion\Solucion\Solucion2c#\obj\Debug\Solucion2c#.exe.config
